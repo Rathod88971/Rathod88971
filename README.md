@@ -1,7 +1,13 @@
 <h1 align="center">Hi there, I'm Rathod Rahul 👋</h1>
-<h3 align="center">AWS Cloud Enthusiast | Building secure, scalable infrastructure on AWS</h3>
+<h3 align="center">AWS Cloud & DevOps Enthusiast |</h3>
 
 <br>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/rathod-rahul-aa179a289/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rahulrathod99989@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Rathod88971"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
 ## 🚀 About Me
 
@@ -72,23 +78,13 @@ A secure patient report notification system built using AWS VPC, EC2, and SNS, w
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Rathod88971&show_icons=true&theme=default" alt="Rathod Rahul's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rathod88971" alt="Rathod Rahul's GitHub streak" height="165"/>
+ <p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rathod88971&show_icons=true&theme=default" alt="Rathod Rahul's GitHub stats" height="165"/>
+  <img src="https://streak-stats.demolab.com/?user=Rathod88971" alt="Rathod Rahul's GitHub streak" height="165"/>
 </p>
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rathod88971&layout=compact" alt="Top languages" height="165"/>
 </p>
-
-<br>
-
-## 📫 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/rathod-rahul-aa179a289/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:rahulrathod99989@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/Rathod88971"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-<br>
 
 <p align="center"><i>Always learning, always building on AWS. Open to Cloud opportunities!</i></p>
