@@ -47,9 +47,7 @@ I'm focused on building and deploying secure, scalable infrastructure on AWS. I 
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
 
 **Databases & Web:**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 <br>
@@ -84,7 +82,7 @@ A secure patient report notification system built using AWS VPC, EC2, and SNS, w
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rathod88971&layout=compact" alt="Top languages" height="165"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=Rathod88971" alt="Rathod Rahul's GitHub streak" height="165"/>
 </p>
 
 <p align="center"><i>Always learning, always building on AWS. Open to Cloud opportunities!</i></p>
