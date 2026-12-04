@@ -79,7 +79,7 @@ BCA graduate focused on building and deploying secure, scalable infrastructure o
 
 ## 📌 Featured Projects
 
-### 📈 [AWS Auto Scaling + CloudWatch](https://github.com/Rathod88971/aws-autoscaling-cloudwatch-project)
+### 📈 [AWS Auto Scaling + CloudWatch](https://github.com/Rathod88971/AWS-Auto-Scaling-CloudWatch-Project-)
 A highly available web application architecture on AWS that automatically scales EC2 capacity based on real-time CPU utilization. An Application Load Balancer distributes traffic across healthy instances while CloudWatch alarms trigger scale-out/scale-in via an Auto Scaling Group, tested end-to-end with live CPU load generation.
 `AWS EC2` `Auto Scaling Group` `Application Load Balancer` `CloudWatch` `VPC` `AMI` `RDS`
 
@@ -95,16 +95,20 @@ A PHP student registration application deployed on AWS EC2, connected to an Amaz
 A secure patient report notification system built using AWS VPC, EC2, and SNS, with private VPC Interface Endpoints to keep traffic off the public internet.
 `AWS VPC` `EC2` `SNS` `VPC Endpoints`
 
+<!-- AZURE PROJECT: uncomment this block after you push the repo, and replace YOUR-AZURE-REPO-NAME with the real repo name
+
 ### ☁️ [Secure Medical Report Notification System: Azure](https://github.com/Rathod88971/YOUR-AZURE-REPO-NAME)
 A secure Azure solution for private medical report notifications using VNet, Virtual Machines, Service Bus, Entra ID, and Key Vault, with Private Endpoint, Private DNS Zone, Service Bus RBAC access policies, and encryption to strengthen data security.
 `Azure VNet` `Virtual Machines` `Service Bus` `Entra ID` `Key Vault` `Private Endpoint`
+
+-->
 
 ---
 
 ## 📊 GitHub Stats
 
-![Rahul's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rathod88971&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rathod88971&layout=compact&theme=radical)
+![Profile Details](./profile-summary-card-output/radical/0-profile-details.svg)
+![Top Languages](./profile-summary-card-output/radical/2-most-commit-language.svg)
 
 ---
 
