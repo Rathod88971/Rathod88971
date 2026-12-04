@@ -107,8 +107,9 @@ A secure Azure solution for private medical report notifications using VNet, Vir
 
 ## 📊 GitHub Stats
 
-![Profile Details](./profile-summary-card-output/radical/0-profile-details.svg)
-![Top Languages](./profile-summary-card-output/radical/2-most-commit-language.svg)
+![Repos](https://img.shields.io/badge/Public_Repos-8-blue?style=for-the-badge&logo=github)
+![Followers](https://img.shields.io/github/followers/Rathod88971?style=for-the-badge&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=Rathod88971&style=for-the-badge&color=blue)
 ---
 
 ## 📫 Connect With Me
