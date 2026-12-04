@@ -109,7 +109,6 @@ A secure Azure solution for private medical report notifications using VNet, Vir
 
 ![Profile Details](./profile-summary-card-output/radical/0-profile-details.svg)
 ![Top Languages](./profile-summary-card-output/radical/2-most-commit-language.svg)
-
 ---
 
 ## 📫 Connect With Me
